@@ -1,2 +1,4 @@
-import pygame as pyg
-from pygame import mixer
+import tkinter as tk
+
+window = tk.Tk()
+window.geometry("300x200")
