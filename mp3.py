@@ -1,4 +1,4 @@
-""" import tkinter as tk
+import tkinter as tk
 
 window = tk.Tk()
 window.geometry("300x200")
@@ -33,7 +33,7 @@ label = tk.Label(
     bg="#2b6cb0",        
     padx=20, pady=10,
 )
-label.pack(pady=10) """
+label.pack(pady=10)
 
 import tkinter as tk
 
