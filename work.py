@@ -1,15 +1,15 @@
 import pygame
 from PIL import Image
 import tkinter as tk
-playlist = {
-play=(
+[
+play(
     pygame.mixer.init(frequency=16000) 
     pygame.mixer.music.load("almost monday - cant slow down.mp3")
     pygame.mixer.music.play()
     while pygame.mixer.music.get_busy() == True:
         continue
 )
-play()
+def play(),
 
 play2(
     pygame.mixer.init(frequency=16000) 
@@ -20,7 +20,7 @@ play2(
     while pygame.mixer.music.get_busy() == True:
         continue
 )
-play2() 
+play2(), 
 
 
 def play3(
@@ -32,5 +32,5 @@ def play3(
     while pygame.mixer.music.get_busy() == True:
         continue
 )
-play3()
-}
+play3(),
+]
